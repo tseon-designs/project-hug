@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* ── Hug Design Tokens ── */
+:root {
+  --bg-main:       #F5EBDD;
+  --bg-card:       rgba(255, 255, 255, 0.4);
+  --bg-card-border:rgba(255, 255, 255, 0.6);
+  --bg-accent:     #EAE6DF;
+  --text-primary:  #2E2E2E;
+  --text-secondary:#5A5A5A;
+  --brand-blue:    #3A4F7A;
+  --message-ai-bg: #3A4F7A;
+  --message-ai-text:#F7F4ED;
+  --message-user-bg:#EAE6DF;
+  --border-subtle: rgba(58, 79, 122, 0.1);
+}
+
+.dark {
+  --bg-main:       #1A2130;
+  --bg-card:       rgba(30, 41, 59, 0.4);
+  --bg-card-border:rgba(255, 255, 255, 0.1);
+  --bg-accent:     #2A3447;
+  --text-primary:  #F7F4ED;
+  --text-secondary:#9CA3AF;
+  --brand-blue:    #6A8DDA;
+  --message-ai-bg: #4A659A;
+  --message-ai-text:#F7F4ED;
+  --message-user-bg:#2A3447;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+
+/* ── Global Reset ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--warm-beige);
+  font-family: 'Google Sans', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Material Symbols utilities ── */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+  vertical-align: middle;
+}
+
